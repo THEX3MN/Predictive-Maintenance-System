@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+
+.env
+.streamlit/secrets.toml
+
+vehicle_data_cleaned.csv
+
+figures/
+results/
+
+.DS_Store
+Thumbs.db
